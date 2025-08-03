@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBNSTEP</title>
+    <link rel="stylesheet" href="CssReset.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header class="d-flex justify-between align-center p-16-312">
+        <!-- 左側：Logo + 導航連結 -->
+        <div class="d-flex gap-24">
+            <!-- Logo -->
+            <div class="d-flex align-center px-12">
+                <a href="#">
+                    <img class="d-block lh-150 ls-4 hover-opacity-40" src="Logo/Logo.png"
+                        alt="URBNSTEP Logo">
+                </a>
+            </div>
+
+            <!-- 導航連結 -->
+            <nav>
+                <ul class="d-flex gap-40">
+                    <li class="py-12">
+                        <a class="text-decoration-none fw-500 lh-150 ls-5 hover-text-secondary" href="#">商品列表</a>
+                    </li>
+                    <li class="py-12">
+                        <a class="text-decoration-none fw-500 lh-150 ls-5 hover-text-secondary" href="#">品牌故事</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- 右側：用戶圖是 -->
+        <div class="d-flex justify-center align-center p-12 w-48 h-48">
+            <a href="#">
+                <img class="w-24 hover-opacity-40" src="icon/person.svg" alt="用戶圖標">
+            </a>
+        </div>
+    </header>
+
+    <!-- ========== 主要內容 ========== -->
+    <main>
+        <!-- 麵包屑導航 -->
+        <nav class="w-131 m-30-0-0-325 d-flex gap-12">
+            <a class="text-decoration-none fw-500 lh-150 ls-5 text-secondary hover-text-dark" href="#">首頁</a>
+            <span class="fw-700 lh-150 text-divider">/</span>
+            <a class="text-decoration-none fw-500 lh-150 ls-5 text-primary" href="#">所有商品</a>
+        </nav>
+
+        <!-- 頁面標題 -->
+        <h1 class="m-20-0-0-325 p-7-0 fs-28 fw-700 lh-120 ls-5">所有商品</h1>
+
+        <!-- 內容容器 -->
+        <div class="d-flex align-items-flex-start gap-24 mt-43">
+            <!-- 側邊欄：商品分類 -->
+            <aside class="m-0-0-0-325 w-196 pr-24 d-flex flex-column gap-16">
+                <a class="min-h-48 border-bottom-1 d-flex gap-8 text-decoration-none sidebar-link" href="#">
+                    <p class="fw-500 lh-150 ls-5 text-green">所有商品</p>
+                </a>
+                <a class="min-h-48 border-bottom-1 d-flex gap-8 text-decoration-none sidebar-link" href="#">
+                    <p class="fw-500 lh-150 ls-5 text-primary">慢跑鞋</p>
+                </a>
+                <a class="min-h-48 border-bottom-1 d-flex gap-8 text-decoration-none sidebar-link" href="#">
+                    <p class="fw-500 lh-150 ls-5 text-primary">滑板鞋</p>
+                </a>
+                <a class="min-h-48 border-bottom-1 d-flex gap-8 text-decoration-none sidebar-link" href="#">
+                    <p class="fw-500 lh-150 ls-5 text-primary">厚底鞋</p>
+                </a>
+                <a class="min-h-48 border-bottom-1 d-flex gap-8 text-decoration-none sidebar-link" href="#">
+                    <p class="fw-500 lh-150 ls-5 text-primary">限定 / 聯名企劃</p>
+                </a>
+            </aside>
+
+            <!-- 產品展示區 -->
+            <section class="w-1076">
+                <!-- 產品網格 -->
+                <div class="d-flex gap-24 flex-wrap">
+                    <!-- 產品卡片 -->
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product.png?raw=true"
+                                alt="PLATFORM 404-1">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">PLATFORM 404</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$2,600</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-1.png?raw=true"
+                                alt="PLATFORM 404-2">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">PLATFORM 404</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$2,600</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-2.png?raw=true"
+                                alt="VM001">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">VM001</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$2,600</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-3.png?raw=true"
+                                alt="Melty Kiss">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">Melty Kiss</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$4,000</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-4.png?raw=true"
+                                alt="BOOMBLOK1">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">BOOMBLOK</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$3,200</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-5.png?raw=true"
+                                alt="BOOMBLOK2">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">BOOMBLOK</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$3,200</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-6.png?raw=true"
+                                alt="R:UNER">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">R:UNER</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$4,000</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-7.png?raw=true"
+                                alt="Sugar Snap">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">Sugar Snap</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$4,000</p>
+                        </div>
+                    </article>
+
+                    <article class="d-flex flex-column gap-15 pb-5">
+                        <a href="index_Detail.html" target="_blank">
+                            <img class="d-flex gap-10 w-342 h-auto vertical-middle hover-filter-shadow"
+                                src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-8.png?raw=true"
+                                alt="Neofoam">
+                        </a>
+                        <div>
+                            <h6 class="fw-700 lh-120 ls-5 m-0 fs-16">Neofoam</h6>
+                            <p class="fw-500 lh-150 ls-5 m-0">NT$4,000</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 分頁器 -->
+                <nav class="m-30-auto w-336 py-11_8" aria-label="分頁導航">
+                    <ul class="d-flex gap-8 justify-center align-center m-0 p-0">
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="前往上一頁">
+                                <img class="min-w-40 p-8 vertical-middle opacity-40"
+                                    src="icon/chevron-left.svg" alt="上一頁">
+                            </a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4 bg-highlight"
+                                href="#" aria-current="page" aria-label="第1頁，目前頁面">1</a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="前往第2頁">2</a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="前往第3頁">3</a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="隱藏頁碼">...</a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="前往第10頁">10</a>
+                        </li>
+                        <li class="d-flex min-w-40 h-40 justify-center align-center pagination-item">
+                            <a class="w-100p h-100p d-flex align-center justify-center text-decoration-none fw-400 lh-150 ls-5 border-radius-4"
+                                href="#" aria-label="前往下一頁">
+                                <img class="min-w-40 p-8 vertical-middle hover-opacity-40"
+                                    src="icon/chevron-right.svg" alt="下一頁">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </section>
+        </div>
+    </main>
+
+    <!-- ========== CTA：會員註冊 ========== -->
+    <section class="d-flex justify-center mt-48 bg-cta py-24">
+        <div class="d-flex gap-24 align-center">
+            <h4 class="fw-700 fs-24 lh-120 ls-5">加入會員取得 9 折優惠</h4>
+            <a href="#"
+                class="d-flex align-center min-h-48 border-radius-4 p-12 px-24 bg-primary text-white text-decoration-none fw-500 lh-150 ls-5 hover-bg-secondary">立即註冊</a>
+        </div>
+    </section>
+
+    <!-- ========== 頁尾 ========== -->
+    <footer class="d-flex p-64-312 bg-gray-light flex-column gap-24">
+        <!-- 主要頁尾內容 -->
+        <div class="d-flex align-center justify-between min-w-1296">
+            <!-- 頁尾Logo -->
+            <div>
+                <a class="d-flex gap-10" href="#">
+                    <img class="lh-150 ls-4 hover-opacity-40 vertical-middle" src="Logo/Logo.png"
+                        alt="URBNSTEP Footer Logo">
+                </a>
+            </div>
+
+            <!-- 頁尾連結 -->
+            <nav>
+                <ul class="d-flex gap-40 m-0 p-0">
+                    <li class="d-flex gap-8 py-12">
+                        <a class="fw-500 lh-150 ls-5 text-decoration-none hover-text-secondary" href="#">商品列表</a>
+                    </li>
+                    <li class="d-flex gap-8 py-12">
+                        <a class="fw-500 lh-150 ls-5 text-decoration-none hover-text-secondary" href="#">品牌故事</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- 版權聲明 -->
+        <div class="min-w-1296 d-flex flex-column align-center border-top pt-32 gap-3">
+            <small class="lh-150 fs-14 ls-5 text-secondary">Copyright ©2025 URBNSTYLE</small>
+            <small class="lh-150 fs-14 ls-5 text-secondary">All Rights Reserved.</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>

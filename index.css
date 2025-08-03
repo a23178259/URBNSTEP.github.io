@@ -1,0 +1,376 @@
+/* ========================================
+   :root 定義
+======================================== */
+
+:root {
+  --color-6c757d: #6c757d;
+  --color-212529: #212529;
+  --color-57a203: #57a203;
+  --color-bffa7385: #bffa7385;
+  --color-c0fa73: #c0fa73;
+  --color-e8fec5: #e8fec5;
+  --color-dee2e6: #dee2e6;
+  --color-f8f9fa: #f8f9fa;
+  --color-white: #fff;
+}
+
+/* ========================================
+   1. CSS RESET & 基礎設定
+======================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  color: var(--color-212529);
+}
+
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+/* ========================================
+   2. Display
+======================================== */
+
+.d-flex {
+  display: flex;
+}
+.d-block {
+  display: block;
+}
+
+/* ========================================
+   3. Flexbox
+======================================== */
+
+.flex-column {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.align-center {
+  align-items: center;
+}
+.align-items-flex-start {
+  align-items: flex-start;
+}
+
+/* ========================================
+   4. 間距設定
+======================================== */
+
+/* Padding */
+.p-8 {
+  padding: 8px;
+}
+.p-12 {
+  padding: 12px;
+}
+.p-24 {
+  padding: 24px;
+}
+.p-64 {
+  padding: 64px;
+}
+
+.py-11_8{
+  padding: 11.8px 0;
+}
+.py-12 {
+  padding: 12px 0;
+}
+.py-24 {
+  padding: 24px 0;
+}
+.py-64 {
+  padding: 64px 0;
+}
+
+.px-12 {
+  padding: 0 12px;
+}
+.px-24 {
+  padding: 0 24px;
+}
+.px-312 {
+  padding: 0 312px;
+}
+
+.pt-32 {
+  padding-top: 32px;
+}
+.pr-24 {
+  padding-right: 24px;
+}
+.pb-5 {
+  padding-bottom: 5px;
+}
+
+.p-16-312 {
+  padding: 16px 312px;
+}
+.p-64-312 {
+  padding: 64px 312px;
+}
+.p-7-0 {
+  padding: 7.3px 0;
+}
+
+/* Margin */
+.m-0 {
+  margin: 0;
+}
+.m-30-auto {
+  margin: 30px auto;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.mt-43 {
+  margin-top: 43px;
+}
+.mt-48 {
+  margin-top: 48px;
+}
+.ml-325 {
+  margin-left: 325px;
+}
+.m-30-0-0-325 {
+  margin: 30px 0 0 325px;
+}
+.m-20-0-0-325 {
+  margin: 20px 0 0 325px;
+}
+.m-0-0-0-325 {
+  margin: 0 0 0 325px;
+}
+
+/* Gap */
+.gap-3 {
+  gap: 3px;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-10 {
+  gap: 10px;
+}
+.gap-12 {
+  gap: 12px;
+}
+.gap-15 {
+  gap: 15px;
+}
+.gap-16 {
+  gap: 16px;
+}
+.gap-24 {
+  gap: 24px;
+}
+.gap-40 {
+  gap: 40px;
+}
+
+/* ========================================
+   5. 寬高設定
+======================================== */
+
+/* Width */
+.w-24 {
+  width: 24px;
+}
+.w-48 {
+  width: 48px;
+}
+.w-100p {
+  width: 100%;
+}
+.w-131 {
+  width: 131px;
+}
+.w-196 {
+  width: 196px;
+}
+.w-336 {
+  width: 336px;
+}
+.w-342 {
+  width: 342.67px;
+}
+.w-1076 {
+  width: 1076px;
+}
+.min-w-1296 {
+  min-width: 1296px;
+}
+.min-w-40 {
+  min-width: 40px;
+}
+
+/* Height */
+.h-40 {
+  height: 40px;
+}
+.h-48 {
+  height: 48px;
+}
+.h-100p {
+  height: 100%;
+}
+.h-auto {
+  height: auto;
+}
+.min-h-48 {
+  min-height: 48px;
+}
+
+/* ========================================
+   6. 字體樣式
+======================================== */
+
+/* Font Weight */
+.fw-400 {
+  font-weight: 400;
+}
+.fw-500 {
+  font-weight: 500;
+}
+.fw-600 {
+  font-weight: 600;
+}
+.fw-700 {
+  font-weight: 700;
+}
+
+/* Font Size */
+.fs-14 {
+  font-size: 14px;
+}
+.fs-16 {
+  font-size: 16px;
+}
+.fs-24 {
+  font-size: 24px;
+}
+.fs-28 {
+  font-size: 28px;
+}
+
+/* Line Height */
+.lh-120 {
+  line-height: 1.2;
+}
+.lh-150 {
+  line-height: 1.5;
+}
+
+/* Letter Spacing */
+.ls-4 {
+  letter-spacing: 0.044em;
+}
+.ls-5 {
+  letter-spacing: 0.05em;
+}
+
+/* ========================================
+   7. 字體顏色 & 背景顏色 & border顏色
+======================================== */
+
+/* text color & hover text color */
+.text-secondary,
+.hover-text-secondary:hover {
+  color: var(--color-6c757d);
+}
+.text-white {
+  color: var(--color-white);
+}
+.text-green,
+/* 側邊欄 字體顏色 hover */
+.sidebar-link:not(:first-child):hover p {
+  color: var(--color-57a203);
+}
+.text-divider {
+  color: var(--color-dee2e6);
+}
+.hover-text-dark:hover {
+  color: var(--color-212529);
+}
+
+/* Background Color */
+.bg-gray-light {
+  background-color: var(--color-f8f9fa);
+}
+.bg-primary {
+  background-color: var(--color-212529);
+}
+.bg-highlight {
+  background-color: var(--color-c0fa73);
+}
+.bg-cta {
+  background-color: var(--color-e8fec5);
+}
+.hover-bg-secondary:hover {
+  background-color: var(--color-6c757d);
+}
+
+/* 分頁 Background Color hover */
+.pagination-item:not(:first-child):not(:last-child) a:hover {
+  background-color: var(--color-bffa7385);
+}
+
+/* border color */
+.border-top {
+  border-top: 1px solid var(--color-dee2e6);
+}
+
+/* 產品img hover */
+.hover-filter-shadow:hover {
+  filter: saturate(300%) drop-shadow(5px 5px 8px var(--color-6c757d));
+}
+
+/* ========================================
+   8. BORDER
+======================================== */
+
+.border-radius-4 {
+  border-radius: 4px;
+}
+
+.border-bottom-1 {
+  border-bottom: 1px;
+}
+
+/* ========================================
+   9. 其他
+======================================== */
+
+/* 連結 */
+.text-decoration-none {
+  text-decoration: none;
+}
+
+/* img設定 */
+.vertical-middle {
+  vertical-align: middle;
+}
+
+/* 透明度 0.4 */
+.opacity-40,
+.hover-opacity-40:hover {
+  opacity: 40%;
+}
+
+

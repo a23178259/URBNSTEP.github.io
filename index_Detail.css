@@ -1,0 +1,596 @@
+/* ========================================
+   :root 定義
+======================================== */
+:root {
+  /* 顏色變數 */
+  --color-6c757d: #6c757d;
+  --color-212529: #212529;
+  --color-57a203: #57a203;
+  --color-bffa7385: #bffa7385;
+  --color-c0fa73: #c0fa73;
+  --color-e8fec5: #e8fec5;
+  --color-dee2e6: #dee2e6;
+  --color-f8f9fa: #f8f9fa;
+  --color-white: #fff;
+  
+  /* 額外顏色 */
+  --color-adb5bd: #adb5bd;
+  --color-d74f4f: #d74f4f;
+  --color-dc3545: #dc3545;
+  --color-aaaaaa: #aaaaaa;
+  
+  /* 字體 */
+  --font-family: "Noto Sans TC", sans-serif;
+  
+  /* 間距 */
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-312: 312px;
+}
+
+/* ========================================
+   1. 全局基礎設定
+======================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  color: var(--color-212529);
+  font-weight: 400;
+}
+
+/* 全局連結樣式 */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-6c757d);
+}
+
+/* 全局圖片樣式 */
+img {
+  vertical-align: middle;
+  max-width: 100%;
+}
+
+/* 全局列表樣式 */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========================================
+   2. 頁首區域
+======================================== */
+.site-header {
+  padding: var(--spacing-16) var(--spacing-312);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: stretch;
+  gap: var(--spacing-24);
+}
+
+.logo-wrapper {
+  padding: 0 var(--spacing-12);
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  gap: var(--spacing-40);
+}
+
+.nav-list li {
+  padding: var(--spacing-12) 0;
+}
+
+.nav-item {
+  font-weight: 500;
+}
+
+.user-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-12);
+  width: 48px;
+  height: 48px;
+  min-height: 48px;
+}
+
+.user-menu a img {
+  width: 24px;
+}
+
+/* 頁首 hover 效果 */
+.logo-wrapper a img:hover,
+.user-menu a img:hover {
+  opacity: 40%;
+}
+
+/* ========================================
+   3. 產品詳情主區域
+======================================== */
+.product-container {
+  padding: var(--spacing-64) var(--spacing-312);
+  display: flex;
+  gap: var(--spacing-24);
+  align-items: flex-start;
+}
+
+.product-gallery {
+  width: 746px;
+  display: flex;
+  gap: var(--spacing-8);
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.product-gallery img {
+  width: 369px;
+  flex-shrink: 0;
+}
+
+.product-sidebar {
+  min-width: 526px;
+}
+
+/* ========================================
+   4. 產品概覽區塊
+======================================== */
+.product-overview {
+  width: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.breadcrumb-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+.breadcrumb-nav h2 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.breadcrumb-list {
+  display: flex;
+  gap: 10px;
+}
+
+.breadcrumb-list a {
+  font-weight: 500;
+}
+
+.breadcrumb-list a:not(:last-of-type) {
+  color: var(--color-6c757d);
+}
+
+.breadcrumb-list span {
+  color: var(--color-dee2e6);
+}
+
+.price-info {
+  display: flex;
+  gap: var(--spacing-8);
+  width: 175px;
+}
+
+.price-info h5 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-57a203);
+}
+
+.price-info span {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  text-decoration: line-through;
+  color: var(--color-adb5bd);
+}
+
+.product-description {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+}
+
+/* ========================================
+   5. 產品選項區塊
+======================================== */
+.product-selections {
+  width: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-48);
+  margin-top: 30px;
+}
+
+.options-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-32);
+}
+
+.color-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.color-list {
+  display: flex;
+  gap: var(--spacing-8);
+}
+
+.color-item {
+  display: flex;
+  gap: var(--spacing-4);
+  flex-direction: column;
+}
+
+.color-item:hover img {
+  opacity: 60%;
+}
+
+.color-item p {
+  text-align: center;
+  color: var(--color-6c757d);
+  font-weight: 500;
+}
+
+.color-item img {
+  width: 64px;
+}
+
+.size-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.size-section small {
+  font-size: 14px;
+  color: var(--color-d74f4f);
+}
+
+.size-list {
+  display: flex;
+  gap: var(--spacing-8);
+  flex-wrap: wrap;
+}
+
+.size-button {
+  width: 160px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 11.5px var(--spacing-24);
+  border: 1px solid var(--color-dee2e6);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.size-button span {
+  font-weight: 500;
+}
+
+.size-button:first-child {
+  border-color: var(--color-212529);
+}
+
+.size-button:hover {
+  transform: scale(1.08);
+  border-color: var(--color-212529);
+}
+
+.size-button:first-child:hover {
+  transform: scale(1.08);
+}
+
+.size-button:nth-child(8),
+.size-button:last-child {
+  border-color: rgba(222, 226, 230, 0.4);
+}
+
+.size-button:nth-child(8) span,
+.size-button:last-child span {
+  color: var(--color-aaaaaa);
+}
+
+.size-button:nth-child(8):hover,
+.size-button:last-child:hover {
+  transform: none;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   6. 行動按鈕區塊
+======================================== */
+.action-buttons {
+  display: flex;
+  gap: var(--spacing-8);
+}
+
+.action-buttons a {
+  display: flex;
+  gap: var(--spacing-8);
+  justify-content: center;
+  width: 259px;
+  border: 1px solid var(--color-212529);
+  border-radius: 4px;
+  padding: 11.5px var(--spacing-24);
+}
+
+.action-buttons a span {
+  font-weight: 500;
+}
+
+.btn-booking {
+  background-color: var(--color-212529);
+}
+
+.btn-booking span {
+  color: var(--color-white);
+}
+
+/* 加入收藏按紐 hover */
+.btn-favorite:hover {
+  border-color: var(--color-dc3545);
+  box-shadow: 0 2px 4px rgba(220, 53, 69, 0.5);
+  transform: translateY(-3px);
+}
+
+.btn-favorite:hover span {
+  color: var(--color-dc3545);
+}
+
+.btn-favorite:hover img {
+  filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg)
+    brightness(104%) contrast(97%);
+  transform: scale(1.2);
+}
+
+/* 門市預約試穿按紐 hover */
+.btn-booking {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-booking::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(255, 255, 255, 0.233),
+    transparent
+  );
+  transition: left 0.6s ease;
+  z-index: 1;
+}
+
+.btn-booking:hover {
+  background-color: var(--color-57a203);
+  border-color: var(--color-57a203);
+  box-shadow: 0 3px 6px rgba(87, 162, 3, 0.5);
+  transform: translateY(-3px);
+}
+
+.btn-booking:hover::before {
+  left: 100%;
+}
+
+.btn-booking:hover img {
+  transform: scale(1.2) rotate(20deg);
+  filter: brightness(1.2);
+}
+
+/* ========================================
+   7. 產品規格區塊
+======================================== */
+.product-specs {
+  margin-top: 30px;
+}
+
+.spec-item {
+  border-bottom: 1px solid var(--color-dee2e6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  padding: 11.5px 0;
+}
+
+.spec-item p {
+  font-weight: 500;
+}
+
+.spec-item ul li {
+  color: var(--color-6c757d);
+}
+
+/* ========================================
+   8. 推薦商品區塊
+======================================== */
+.recommend-section {
+  padding: var(--spacing-48) var(--spacing-312);
+  display: flex;
+  justify-content: center;
+}
+
+.recommend-wrapper {
+  min-width: 1296px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.recommend-wrapper h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.product-list {
+  display: flex;
+  gap: var(--spacing-24);
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+  flex: 1;
+}
+
+.product-item a:hover img {
+  filter: saturate(300%) drop-shadow(5px 5px 8px var(--color-6c757d));
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.product-info h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.product-info p {
+  font-weight: 500;
+}
+
+/* ========================================
+   9. CTA 會員區塊
+======================================== */
+.membership-section {
+  margin-top: var(--spacing-48);
+  background-color: var(--color-e8fec5);
+  padding: var(--spacing-24) 0;
+  display: flex;
+  justify-content: center;
+}
+
+.membership-content {
+  display: flex;
+  gap: var(--spacing-24);
+  align-items: center;
+}
+
+.membership-content h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.btn-register {
+  min-height: 48px;
+  border-radius: 4px;
+  padding: var(--spacing-12) var(--spacing-24);
+  background-color: var(--color-212529);
+  color: var(--color-white);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+}
+
+.btn-register:hover {
+  background-color: var(--color-6c757d);
+  color: var(--color-white);
+}
+
+/* ========================================
+   10. 頁尾區塊
+======================================== */
+.site-footer {
+  padding: var(--spacing-64) var(--spacing-312);
+  background-color: var(--color-f8f9fa);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-24);
+}
+
+.footer-content {
+  min-width: 1296px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-logo a {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-logo a img:hover {
+  opacity: 40%;
+}
+
+.footer-nav ul {
+  display: flex;
+  gap: var(--spacing-40);
+}
+
+.footer-nav li {
+  display: flex;
+  gap: var(--spacing-8);
+  min-height: 48px;
+  padding: var(--spacing-12) 0;
+}
+
+.footer-nav a {
+  font-weight: 500;
+}
+
+/* 版權聲明 */
+.copyright-info {
+  min-width: 1296px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-top: 1px solid var(--color-dee2e6);
+  padding-top: var(--spacing-32);
+  gap: 3px;
+}
+
+.copyright-info small {
+  font-size: 14px;
+  color: var(--color-6c757d);
+}
